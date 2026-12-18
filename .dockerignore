@@ -1,0 +1,8 @@
+.git
+Thirdparty/DBoW2/build
+Thirdparty/DBoW2/lib
+Thirdparty/g2o/build
+Thirdparty/g2o/lib
+Examples/RGB-D/Planar_SLAM
+build
+lib
